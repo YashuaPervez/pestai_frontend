@@ -1,4 +1,10 @@
 import { AssistantSettingsForm } from "@/components/assistant-settings-form";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Assistant Settings | Pest Pal",
+  description: "Configure your AI receptionist settings",
+};
 
 export default function AssistantSettingsPage() {
   return (
